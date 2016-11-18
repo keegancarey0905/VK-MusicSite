@@ -3,8 +3,8 @@ import { connect } from 'react-redux';
 
 import { bindActionCreators } from 'redux'
 
-import UserData from '../components/menu/user_data.jsx';
-import MenuButtonsList from '../components/menu/menu_buttons.jsx';
+import UserData from '../components/menu/userData';
+import MenuButtonsList from '../components/menu/menu_buttons';
 
 import * as menuActions from '../actions/menuActions';
 import { loadUserData } from '../api';
@@ -28,7 +28,7 @@ class Menu extends Component {
 
 		return (
 			<div className="menu-section">
-				<UserData data={user} {...this.state} {...this.props} />
+				<UserData data={user} />
 				<MenuButtonsList {...this.state} {...this.props}  />
 			</div>
 		)
